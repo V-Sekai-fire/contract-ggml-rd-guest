@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "contract-ggml-rd-guest"
+abstract: "The ggml backend on the engine's rendering device for sandbox guests: Lean-emitted kernels, a CPU fallback, and the oracles that check them."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: MIT
+repository-code: "https://github.com/V-Sekai-fire/contract-ggml-rd-guest"
